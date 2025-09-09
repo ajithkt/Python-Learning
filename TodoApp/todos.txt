@@ -1,2 +1,4 @@
 cook food
-Excersise
+Learn New Python
+Learn Standard and External modules/libraries
+Learn functions arguments and parameters
