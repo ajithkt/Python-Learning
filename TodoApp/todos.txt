@@ -1,14 +1,9 @@
 cook food
- and packLearn Python
-Learn Standard and External modules/libraries
+Learn Python
+Learn Standard and External modules & libraries
+
 Learn functions with parameters and argument
 Learn GUI and WEB
-
 Clean floor
-Pack food
-
 Teach kids
- and pack food
-
-Clean floor
-s
+Learn Daily

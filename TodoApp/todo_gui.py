@@ -29,7 +29,6 @@ while True:
         case "Edit":
             todo_to_be_edited=values["todos"][0]
             new_todo=values["todo"] + "\n"
-
             todos = functions1.get_todos()
             index = todos.index(todo_to_be_edited)
             todos[index] = new_todo
