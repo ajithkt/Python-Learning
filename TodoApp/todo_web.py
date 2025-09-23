@@ -3,6 +3,11 @@ import functions1
 
 todos = functions1.get_todos()
 
+def addtodo():
+    todo=st.session_state["new_todo"] + "\n"
+    todos.append(todo)
+    functions1.write_todos(todos)
+
 st.title("My ToDo Web App")
 st.subheader("Testing sub header")
 st.write("Testing normal text")
@@ -10,4 +15,6 @@ st.write("Testing normal text")
 for todo in todos:
     st.checkbox(todo)
 
-st.text_input("", placeholder="Add a new todo item..")
+st.text_input("", placeholder="Add a new todo item..", on_change=addtodo, key="new_todo")
+
+st.session_state
